@@ -1,0 +1,436 @@
+<!-- #region head -->
+<!doctype html>
+<html
+  lang="en"
+  class="page"
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Landing Page</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="icon"
+      href="/layout_landing-page/assets/logo-CLd4sOGk.png"
+      type="image/svg+xml"
+    />
+    <script
+      src="src/scripts/main.js"
+      defer
+    ></script>
+    <link rel="stylesheet" crossorigin href="/layout_landing-page/assets/index-DC34UwJj.css">
+  </head>
+  <!-- #endregion-->
+  <body class="page__body">
+    <!-- #region header -->
+
+    <header class="header">
+      <div class="container">
+        <div class="header__content">
+          <div class="top-bar">
+            <a
+              href="#top"
+              class="top-bar__logo"
+            >
+              <img
+                src="/layout_landing-page/assets/logo-CLd4sOGk.png"
+                alt="Nothing(R)"
+              />
+            </a>
+            <div class="top-bar__icons">
+              <div class="top-bar__phone">
+                <a
+                  href="tel:+123455555555"
+                  class="icon icon--phone top-bar__phone-icon"
+                ></a>
+
+                <a
+                  href="tel:+123455555555"
+                  class="top-bar__phone-number"
+                >
+                  <img
+                    src="data:image/png;base64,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"
+                    alt="phone-num"
+                  />
+                </a>
+              </div>
+
+              <a
+                href="#menu"
+                class="icon icon--menu"
+              ></a>
+            </div>
+          </div>
+          <div class="header__bottom">
+            <h1 class="header__title">
+              Bring joy back
+              <br />
+              to the everyday
+            </h1>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- #endregion -->
+    <!-- #region menu -->
+    <aside
+      class="menu page__menu"
+      id="menu"
+    >
+      <div class="container">
+        <div class="top-bar menu__top">
+          <a
+            href="#"
+            class="top-bar__logo-link"
+          >
+            <img
+              src="/layout_landing-page/assets/logo-CLd4sOGk.png"
+              alt="Nothing(R)"
+              class="top-bar__logo"
+            />
+          </a>
+          <div class="header__icons">
+            <a
+              href="#"
+              class="icon icon--close"
+            ></a>
+          </div>
+        </div>
+        <div class="menu__bottom">
+          <nav class="nav menu__nav">
+            <ul class="nav__list">
+              <li class="nav__item">
+                <a
+                  class="nav__link"
+                  href="#products"
+                >
+                  Products
+                </a>
+              </li>
+              <li class="nav__item">
+                <a
+                  class="nav__link"
+                  href="#store"
+                >
+                  Store
+                </a>
+              </li>
+              <li class="nav__item">
+                <a
+                  class="nav__link"
+                  href="#login"
+                >
+                  Login
+                </a>
+              </li>
+              <li class="nav__item">
+                <a
+                  class="nav__link"
+                  href="#cart"
+                >
+                  Cart(0)
+                </a>
+              </li>
+            </ul>
+          </nav>
+          <a
+            href=" tel:+1 234 5555-55-55 "
+            class="menu__phone-number"
+          >
+            +1 234 5555-55-55
+          </a>
+          <a
+            href=" tel:+1 234 5555-55-55 "
+            class="menu__call-to-order"
+          >
+            call to order
+          </a>
+        </div>
+      </div>
+    </aside>
+    <!-- #endregion  -->
+    <main class="main">
+      <div class="container">
+        <div class="main__content">
+          <!-- #region recommended -->
+          <section
+            class="recommended"
+            id="products"
+          >
+            <h2 class="section-title">Recommended</h2>
+            <div class="recommended__products">
+              <article class="products recommended__product">
+                <img
+                  class="products__photo"
+                  src="/layout_landing-page/assets/phone-BFnvBJyl.png"
+                  alt="phone img"
+                />
+                <h3 class="products__text">Phone (1)</h3>
+                <p class="products__dic">
+                  Designed with instinct, to bring joy back to the everyday.
+                  Through the Glyph Interface, a perfected OS and exceptional
+                  dual camera. All startlingly fast.
+                </p>
+                <p class="products__price">$ 499.00</p>
+              </article>
+              <article class="products recommended__product">
+                <img
+                  class="products__photo"
+                  src="/layout_landing-page/assets/block-first-CKjcKT5a.png"
+                  alt="phone img"
+                />
+                <h3 class="products__text">Ear (2)</h3>
+                <p class="products__dic">
+                  Perfecting the path from artist to ear. So that music sounds
+                  just as it was intended.
+                </p>
+                <p class="products__price">$ 149.00</p>
+              </article>
+              <article class="products recommended__product">
+                <img
+                  class="products__photo"
+                  src="/layout_landing-page/assets/heatsetstic-D_UvKF19.png"
+                  alt="phone img"
+                />
+                <h3 class="products__text">Ear (stick)</h3>
+                <p class="products__dic">
+                  Tech you can’t feel. Leaving just space for sound to come to
+                  life. Powered by custom sound technology.
+                </p>
+                <h3 class="products__price">$ 119.00</h3>
+              </article>
+            </div>
+          </section>
+          <!-- #endregion-->
+          <!-- #region srote -->
+          <section
+            class="store"
+            id="store"
+          >
+            <h2 class="section-title">Browse Nothing products by category</h2>
+
+            <div class="categories__wrapped">
+              <article class="category">
+                <div class="category__photos">
+                  <a
+                    href="#"
+                    class="category__link category__link--wide"
+                  >
+                    <img
+                      src="/layout_landing-page/assets/first-block-81Y4dpd3.png"
+                      alt="All products"
+                      class="category__photo"
+                    />
+                  </a>
+
+                  <a
+                    href="#"
+                    class="category__link category__link--square"
+                  >
+                    <img
+                      src="/layout_landing-page/assets/block-first-CKjcKT5a.png"
+                      alt="All products"
+                      class="category__photo"
+                    />
+                  </a>
+                </div>
+
+                <h3 class="category__title">All products</h3>
+              </article>
+
+              <article class="category">
+                <div class="category__photos">
+                  <a
+                    href="#"
+                    class="category__link category__link--square"
+                  >
+                    <img
+                      src="/layout_landing-page/assets/block-two-DSoOy1xn.png"
+                      alt="Audio"
+                      class="category__photo"
+                    />
+                  </a>
+
+                  <a
+                    href="#"
+                    class="category__link category__link--wide"
+                  >
+                    <img
+                      src="/layout_landing-page/assets/second-block-CNTT4GTW.png"
+                      alt="Audio"
+                      class="category__photo"
+                    />
+                  </a>
+                </div>
+                <h3 class="category__title">Audio</h3>
+              </article>
+
+              <article class="category">
+                <div class="category__photos">
+                  <a
+                    href="#"
+                    class="category__link category__link--wide"
+                  >
+                    <img
+                      src="/layout_landing-page/assets/block-three-C6mrKiPQ.png"
+                      alt="Accessories"
+                      class="category__photo"
+                    />
+                  </a>
+
+                  <a
+                    href="#"
+                    class="category__link category__link--square"
+                  >
+                    <img
+                      src="/layout_landing-page/assets/three-block-DyGLtTgi.png"
+                      alt=" Accessories"
+                      class="category__photo"
+                    />
+                  </a>
+                </div>
+
+                <h3 class="category__title">Accessories</h3>
+              </article>
+              <div class="categories__wrapped--button">
+                <button class="category__button">View all</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- #endregion-->
+        </div>
+      </div>
+    </main>
+    <footer class="footer"></footer>
+
+    <div class="container">
+      <!-- #region about-us -->
+      <section class="about-us">
+        <h2 class="about-us__title section-title section-title--aligh--left">
+          About us
+        </h2>
+        <p class="about-us--dic">
+          We’re a London-based tech company on a mission to remove barriers
+          between people and technology.
+          <br />
+          <br />
+
+          To do this, we’re crafting intuitive, flawlessly connected products
+          that improve our lives without getting in the way. No confusing
+          tech-speak. No silly product names. Just artistry, passion and trust.
+          And products we’re proud to share with our friends and family. Simple.
+          <br />
+          <br />
+          Because beautiful tech shouldn’t be complicated.
+        </p>
+      </section>
+      <!-- #endregion-->
+      <section
+        class="contact-us"
+        id="contact-us"
+      >
+        <h2 class="contact-us__title section-title">Contact us</h2>
+
+        <form
+          class="contact-us__form"
+          action="email"
+          method="get"
+          autocomplete="off"
+          onsubmit="this.reset(); return false;"
+        >
+          <input
+            class="contact-us__input"
+            required
+            type="text"
+            name="contact-name"
+            placeholder="John Smith"
+            autocomplete="off"
+          />
+
+          <input
+            class="contact-us__input"
+            required
+            type="email"
+            name="contact-email"
+            placeholder="example@email.com"
+            autocomplete="off"
+          />
+
+          <textarea
+            class="contact-us__textarea"
+            required
+            name="message"
+            placeholder="Your message"
+            autocomplete="off"
+          ></textarea>
+
+          <button
+            class="category__button contact-us__button"
+            type="submit"
+          >
+            Send
+          </button>
+        </form>
+        <div class="contact-us__elements">
+          <p class="contact-us__info">Phone</p>
+          <a
+            href="tel:+123455555555"
+            class="contact-us__value"
+          >
+            +1 234 5555-55-55
+          </a>
+
+          <p class="contact-us__info">Email</p>
+          <a
+            href="mailto:hello@nothing.com"
+            class="contact-us__value"
+          >
+            hello@nothing.com
+          </a>
+
+          <p class="contact-us__info">Address</p>
+          <a
+            href="tel:+123455555555"
+            class="contact-us__value"
+            target="_blank"
+          >
+            400 first ave.
+            <br />
+            suite 700
+            <br />
+            Minneapolis, MN 55401
+          </a>
+        </div>
+        <!-- #endregion-->
+      </section>
+    </div>
+  </body>
+</html>
